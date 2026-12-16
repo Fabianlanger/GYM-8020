@@ -1,5 +1,6 @@
 package nl.ibs.gym8020.ui.dashboard
 
+import nl.ibs.gym8020.core.stats.*
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material3.Icon
 import nl.ibs.gym8020.ui.components.PlainCard
@@ -119,6 +120,8 @@ fun DashboardScreen(container: AppContainer, onOpenBodyweight: () -> Unit, onOpe
             DecoCard(corners = true) { Text(stringResource(R.string.dash_empty), color = Gym.Muted, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth()) }
         }
 
+        VolumePanel(d.volumes, d.unit)
+
         // Progress on three levels.
         DecoDivider()
         Eyebrow(stringResource(R.string.dash_progress))
@@ -188,9 +191,15 @@ fun DashboardScreen(container: AppContainer, onOpenBodyweight: () -> Unit, onOpe
         LineButton(stringResource(R.string.body_manage), onClick = onOpenBodyweight, icon = Icons.Filled.MonitorWeight, modifier = Modifier.fillMaxWidth())
 
         // Records.
-        if (d.records.isNotEmpty()) {
+        if (d.records.isNotEmpty() || d.volumes.isNotEmpty()) {
             DecoDivider()
             Eyebrow(stringResource(R.string.dash_records))
+            if (d.volumes.isNotEmpty()) {
+                BadgePair(VolumeSummary(
+                    VolumeBadge(d.volumes.maxOf { it.kg }),
+                    VolumeBadge(d.volumes.weeklyKg().values.max()),
+                ), unit, records = true)
+            }
             val byId = d.exercises.associateBy { it.id }
             val fmt = DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)
             d.records.values.sortedByDescending { it.date }.forEach { r ->

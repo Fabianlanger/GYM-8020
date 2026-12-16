@@ -75,3 +75,22 @@ De app staat los van IBS, met een subtiele knipoog ernaar (oktober 2026).
 - **Doelkaart**: label in caps (`ZWAAR · TARGET 6`), gewicht groot in geel, schijven klein eronder in `textMuted`, getrapte hoeken.
 - **Invoer reps**: grote stepper (− / +) met tikvlakken ≥ 56 dp.
 - **Knoppen secundair**: omlijnd crème, chevron `›`, zoals op de website.
+
+## 7. Volumebadges · Zonnewaaier
+
+De eigenaar koos op 16 december 2026 voor ontwerp B van [#107](https://github.com/Fabianlanger/GYM-8020/issues/107).
+De stijlproef bestond uit een stapelwolk, een orka en een maanlander. De getrapte lijst, zonnewaaier,
+ruit en het gele naambord blijven voor alle 59 klassen gelijk. De illustratie wisselt per klasse.
+
+De drie proeftekeningen zijn de maatstaf. Laat het ritme van de waaier terugkomen in het onderwerp,
+bijvoorbeeld in de veren van de struisvogel, het paneel van de piano of de spaken van het boorwiel.
+Gebruik lange gebogen lijnen voor beweging en laat donkere uitsparingen de vorm volgen. Houd
+constructies zoals brugkabels strak. Controleer het silhouet ook klein en zonder naamplaat.
+
+- Leg `volume_badge_frame.xml` en één `volume_badge_NN_*.xml` uit `app/src/main/res/drawable/`
+  op dezelfde plek met dezelfde afmetingen. Beide gebruiken een tekenvlak van 260 × 246.
+  Het nummer volgt de [volumeladder](research/volume-ladder-v2.md).
+- Centreer de vertaalde naam op de gele strook (130, 216). Gebruik Poppins Medium in hoofdletters,
+  bijna-zwart, met maximaal 160 eenheden tekstbreedte. Zet het gewicht eronder in Poppins SemiBold
+  in warmgeel. Houd naam en gewicht los van de tekening.
+- De klassebepaling, controle van de geschatte gewichten en schermen horen bij [#103](https://github.com/Fabianlanger/GYM-8020/issues/103).

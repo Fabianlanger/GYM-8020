@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="130dp" android:height="123dp"
+    android:viewportWidth="260" android:viewportHeight="246">
+    <path android:pathData="M105 85Q76 90 70 65 62 88 84 96 58 91 46 102 59 122 97 116Z" android:fillColor="#F9C852" android:strokeColor="#171717" android:strokeWidth="3" />
+    <path android:pathData="M55 102Q72 97 90 108 62 110 55 102Z" android:fillColor="#171717" />
+    <path android:pathData="M155 85Q184 90 190 65 198 88 176 96 202 91 214 102 201 122 163 116Z" android:fillColor="#F9C852" android:strokeColor="#171717" android:strokeWidth="3" />
+    <path android:pathData="M205 102Q188 97 170 108 198 110 205 102Z" android:fillColor="#171717" />
+    <path android:pathData="M89 89Q118 67 130 72 142 67 171 89 167 111 156 133L151 145H109L104 133Q93 111 89 89Z" android:fillColor="#F9C852" android:strokeColor="#171717" android:strokeWidth="3" />
+    <path android:pathData="M92 90Q109 78 117 81 128 84 119 95C114 104 126 106 118 115Q107 121 100 114ZM141 81Q152 86 164 89L161 108Q157 112 149 108 139 104 145 96 150 91 141 81Z" android:fillColor="#171717" />
+    <path android:pathData="M102 104C102 101.239 104.686 99 108 99 111.314 99 114 101.239 114 104 114 106.761 111.314 109 108 109 104.686 109 102 106.761 102 104Z" android:fillColor="#FEF9ED" />
+    <path android:pathData="M105.4 104C105.4 102.714 106.086 101.525 107.2 100.882 108.314 100.239 109.686 100.239 110.8 100.882 111.914 101.525 112.6 102.714 112.6 104 112.6 105.286 111.914 106.475 110.8 107.118 109.686 107.761 108.314 107.761 107.2 107.118 106.086 106.475 105.4 105.286 105.4 104Z" android:fillColor="#171717" />
+    <path android:pathData="M106.7 103C106.7 102.282 107.282 101.7 108 101.7 108.718 101.7 109.3 102.282 109.3 103 109.3 103.718 108.718 104.3 108 104.3 107.282 104.3 106.7 103.718 106.7 103Z" android:fillColor="#FEF9ED" />
+    <path android:pathData="M158 104C158 101.239 155.314 99 152 99 148.686 99 146 101.239 146 104 146 106.761 148.686 109 152 109 155.314 109 158 106.761 158 104Z" android:fillColor="#FEF9ED" />
+    <path android:pathData="M154.6 104C154.6 102.714 153.914 101.525 152.8 100.882 151.686 100.239 150.314 100.239 149.2 100.882 148.086 101.525 147.4 102.714 147.4 104 147.4 105.286 148.086 106.475 149.2 107.118 150.314 107.761 151.686 107.761 152.8 107.118 153.914 106.475 154.6 105.286 154.6 104Z" android:fillColor="#171717" />
+    <path android:pathData="M153.3 103C153.3 102.282 152.718 101.7 152 101.7 151.282 101.7 150.7 102.282 150.7 103 150.7 103.718 151.282 104.3 152 104.3 152.718 104.3 153.3 103.718 153.3 103Z" android:fillColor="#FEF9ED" />
+    <path android:pathData="M117 79Q116 67 133 62 130 67 128 70 140 64 147 72L138 75Q145 84 130 89L134 81Z" android:fillColor="#F9C852" />
+    <path android:pathData="M122 78Q126 74 132 74M133 81L139 78" android:strokeColor="#171717" android:strokeWidth="1.8" />
+    <path android:pathData="M103 130C106 120 118 121 130 124 142 121 154 120 157 130Q162 146 130 146 98 146 103 130Z" android:fillColor="#171717" android:strokeColor="#F9C852" android:strokeWidth="3" />
+    <path android:pathData="M112 131C112 129.343 114.239 128 117 128 119.761 128 122 129.343 122 131 122 132.657 119.761 134 117 134 114.239 134 112 132.657 112 131Z" android:fillColor="#F9C852" />
+    <path android:pathData="M148 131C148 129.343 145.761 128 143 128 140.239 128 138 129.343 138 131 138 132.657 140.239 134 143 134 145.761 134 148 132.657 148 131Z" android:fillColor="#F9C852" />
+    <path android:pathData="M119 140Q130 143 141 140" android:strokeColor="#F9C852" android:strokeWidth="2" />
+    <path android:pathData="M104 145Q130 164 156 145" android:strokeColor="#F9C852" android:strokeWidth="3.4" />
+    <path android:pathData="M125 155C125 152.239 127.239 150 130 150 132.761 150 135 152.239 135 155 135 157.761 132.761 160 130 160 127.239 160 125 157.761 125 155Z" android:fillColor="#171717" android:strokeColor="#F9C852" android:strokeWidth="3" />
+    <path android:pathData="M114 176Q120 172 120 164 130 155 140 164 140 172 146 176Z" android:fillColor="#F9C852" android:strokeColor="#171717" android:strokeWidth="1.5" />
+    <path android:pathData="M126.2 179C126.2 176.901 127.901 175.2 130 175.2 132.099 175.2 133.8 176.901 133.8 179 133.8 181.099 132.099 182.8 130 182.8 127.901 182.8 126.2 181.099 126.2 179Z" android:fillColor="#F9C852" />
+    <path android:pathData="M120 171H140" android:strokeColor="#171717" android:strokeWidth="2" />
+    <path android:pathData="M81 129Q81.8 136.2 86.6 137 81.8 137.8 81 145 80.2 137.8 75.4 137 80.2 136.2 81 129Z" android:fillColor="#FEF9ED" />
+    <path android:pathData="M187 122.4Q187.56 127.44 190.92 128 187.56 128.56 187 133.6 186.44 128.56 183.08 128 186.44 127.44 187 122.4Z" android:fillColor="#F9C852" />
+</vector>

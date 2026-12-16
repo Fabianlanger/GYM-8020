@@ -1,5 +1,6 @@
 package nl.ibs.gym8020.ui.training
 
+import nl.ibs.gym8020.core.stats.*
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -98,6 +99,7 @@ data class Summary(
     val muscles: MuscleMap? = null,
     /** Exercise names for the muscle map. */
     val exerciseById: Map<Long, ExerciseEntity> = emptyMap(),
+    val volume: VolumeSummary? = null,
 )
 
 suspend fun buildSummary(c: AppContainer, sessionId: Long): Summary? {
@@ -166,7 +168,11 @@ suspend fun buildSummary(c: AppContainer, sessionId: Long): Summary? {
     val muscles = MuscleComparison.of(
         current, ses.map { it.exerciseId }, previous, previousSession?.let { history.setsOf(it.id) }, stats.muscles,
     ).takeIf { it.breakdown.isNotEmpty() }
-    return Summary(session, work, reached, total, records, unit, workout, lines, muscles, stats.exercises)
+    val volume = (history.earlier.asReversed() + history.training).map {
+        TrainingVolume(it.startedAt.toLocalDate(), it.workout,
+            nl.ibs.gym8020.core.logic.Strength.volume(history.setsOf(it.id)))
+    }.volumeSummary()
+    return Summary(session, work, reached, total, records, unit, workout, lines, muscles, stats.exercises, volume)
 }
 
 /**
@@ -197,6 +203,7 @@ fun SummaryScreen(container: AppContainer, sessionId: Long, onDone: () -> Unit, 
         }
         FlourishDivider()
         if (s != null) {
+            s.volume?.let { nl.ibs.gym8020.ui.dashboard.BadgePair(it, s.unit) }
             s.workout?.let { WorkoutComparisonCard(s.session.schemaName, it, s.unit) }
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Stat(formatDuration((s.session.endedAt ?: s.session.startedAt) - s.session.startedAt), stringResource(R.string.sum_duration), Modifier.weight(1f))
