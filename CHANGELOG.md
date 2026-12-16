@@ -10,6 +10,13 @@ toont de sectie van die versie (kop `## 1.2.0`). Hoe een versie gemaakt wordt: `
 
 Nothing yet. / Nog niets.
 
+## 1.1.0
+
+- Earn 59 illustrated volume badges. See your session and week in each summary, explore volume by workout
+  and compare your best session and week with your lifetime total on the dashboard.
+- Verdien 59 geïllustreerde volumebadges. Bekijk je training en week in elke samenvatting, volg het volume
+  per workout en bekijk je beste training, beste week en totaal op het dashboard.
+
 ## 1.0.0 (2026-11-16)
 
 The first public version. Changes since the private test version 0.6.1. / De eerste openbare versie.

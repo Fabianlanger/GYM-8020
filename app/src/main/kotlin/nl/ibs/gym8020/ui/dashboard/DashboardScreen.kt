@@ -1,6 +1,8 @@
 package nl.ibs.gym8020.ui.dashboard
 
-import nl.ibs.gym8020.core.stats.*
+import nl.ibs.gym8020.core.stats.VolumeSummary
+import nl.ibs.gym8020.core.stats.VolumeBadge
+import nl.ibs.gym8020.core.stats.weeklyKg
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material3.Icon
 import nl.ibs.gym8020.ui.components.PlainCard

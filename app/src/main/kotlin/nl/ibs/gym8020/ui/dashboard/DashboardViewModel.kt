@@ -1,6 +1,6 @@
 package nl.ibs.gym8020.ui.dashboard
 
-import nl.ibs.gym8020.core.stats.*
+import nl.ibs.gym8020.core.stats.TrainingVolume
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.Dispatchers

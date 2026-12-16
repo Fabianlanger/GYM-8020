@@ -1,6 +1,8 @@
 package nl.ibs.gym8020.ui.training
 
-import nl.ibs.gym8020.core.stats.*
+import nl.ibs.gym8020.core.stats.TrainingVolume
+import nl.ibs.gym8020.core.stats.VolumeSummary
+import nl.ibs.gym8020.core.stats.volumeSummary
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
