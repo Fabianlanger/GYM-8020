@@ -82,6 +82,11 @@ De eigenaar koos op 16 december 2026 voor ontwerp B van [#107](https://github.co
 De stijlproef bestond uit een stapelwolk, een orka en een maanlander. De getrapte lijst, zonnewaaier,
 ruit en het gele naambord blijven voor alle 59 klassen gelijk. De illustratie wisselt per klasse.
 
+De drie proeftekeningen zijn de maatstaf. Laat het ritme van de waaier terugkomen in het onderwerp,
+bijvoorbeeld in de veren van de struisvogel, het paneel van de piano of de spaken van het boorwiel.
+Gebruik lange gebogen lijnen voor beweging en laat donkere uitsparingen de vorm volgen. Houd
+constructies zoals brugkabels strak. Controleer het silhouet ook klein en zonder naamplaat.
+
 - Leg `volume_badge_frame.xml` en één `volume_badge_NN_*.xml` uit `app/src/main/res/drawable/`
   op dezelfde plek met dezelfde afmetingen. Beide gebruiken een tekenvlak van 260 × 246.
   Het nummer volgt de [volumeladder](research/volume-ladder-v2.md).
