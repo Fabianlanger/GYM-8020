@@ -1,5 +1,6 @@
 package nl.ibs.gym8020.ui.dashboard
 
+import nl.ibs.gym8020.core.stats.TrainingVolume
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.Dispatchers
@@ -30,6 +31,7 @@ import nl.ibs.gym8020.data.toMeasurement
 import java.time.LocalDate
 
 data class DashboardData(
+    val volumes: List<TrainingVolume> = emptyList(),
     val unit: WeightUnit = WeightUnit.KG,
     val targetPerWeek: Int? = null,
     val trainingsPerWeek: List<WeekValue> = emptyList(),
@@ -113,7 +115,13 @@ class DashboardViewModel(private val c: AppContainer) : ViewModel() {
         val lastTrained = sets.groupBy { it.exerciseId }.mapValues { (_, l) -> l.maxOf { it.date } }
         val activePlan = db.weekPlans().all().firstOrNull { it.active }
 
+        val bySession = sets.groupBy { it.sessionId }
+        val volumes = sessions.sortedWith(compareBy({ it.startedAt }, { it.id })).map {
+            TrainingVolume(it.startedAt.toLocalDate(), it.schemaName,
+                nl.ibs.gym8020.core.logic.Strength.volume(bySession[it.id].orEmpty()))
+        }
         return DashboardData(
+            volumes = volumes,
             unit = settings.unit,
             targetPerWeek = activePlan?.targetPerWeek,
             trainingsPerWeek = Dashboard.trainingsPerWeek(sessionRecords, today, DASHBOARD_WEEKS),

@@ -43,8 +43,8 @@ objecten (58 stappen), gemiddeld ×1,22**.
 | 8 | een dolfijn (tuimelaar) | 300 kg | 1,11 | 136–635 kg; meeste dieren lichter | [NPS Channel Islands](https://www.nps.gov/chis/learn/nature/bottlenose-dolphin.htm) (max ≥ 635 kg); [NOAA](https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin) (cijfer niet in snippet) | C | korte snavel en gebogen rugvin, springend in een boog boven een golf |
 | 9 | een ijsbeer | 400 kg | 1,33 | ♂ 350–650 kg | [SeaWorld](https://seaworld.org/animals/facts/mammals/polar-bear/) (eerste onderzoek) | A | lange nek en kleine kop; staand op ijsschots |
 | 10 | een concertvleugel | 480 kg | 1,20 | 450–480 kg | [Steinway UK FAQ](https://steinway.co.uk/?p=1831) (eerste onderzoek) | A | vleugelvormige kast met opengezette klep op stok; drie poten |
-| 11 | een Fries paard | 560 kg | 1,17 | 540–635 kg | [Mad Barn rasprofiel](https://madbarn.com/friesian-horse-breed-profile/) (eerste onderzoek) | C | golvende lange manen en 'sokken' (behang) boven de hoeven; gebogen hals |
-| 12 | een koe | 650 kg | 1,16 | 600–770 kg | [CBS-factsheet](https://www.cbs.nl/-/media/imported/documents/2015/14/factsheet-nieuwe-personenautos-in-nederland.pdf?la=nl-nl) (eerste onderzoek) | B | zwartbonte vlekken, uier en koebel |
+| 11 | een Fries paard | 590 kg | 1,23 | 540–635 kg | [Mad Barn rasprofiel](https://madbarn.com/friesian-horse-breed-profile/) (eerste onderzoek) | C | golvende lange manen en 'sokken' (behang) boven de hoeven; gebogen hals |
+| 12 | een koe | 650 kg | 1,10 | 600–770 kg | [CBS-factsheet](https://www.cbs.nl/-/media/imported/documents/2015/14/factsheet-nieuwe-personenautos-in-nederland.pdf?la=nl-nl) (eerste onderzoek) | B | zwartbonte vlekken, uier en koebel |
 | 13 | een bizon | 800 kg | 1,23 | ♂ tot ~900 kg, ♀ ~450 kg | [NPS Bison Facts](https://www.nps.gov/articles/bison-facts.htm) | A | hoge schouderbult met dikke wollige vacht; korte gebogen hoorntjes |
 | 14 | een kuub water | 1 t | 1,25 | exact | definitie (1 L water ≈ 1 kg) | A | kubus met golfjes op het bovenvlak en '1 m³' |
 | 15 | een giraf | 1,2 t | 1,20 | ♀ ~830, ♂ tot 1.360 kg | [Smithsonian](https://movementoflife.si.edu/species/giraffe) (eerste onderzoek) | A | heel lange nek met vlekkenpatroon; hoorntjes (ossicones) |
@@ -193,3 +193,22 @@ Rijkswaterstaat noemt 680 t voor het bolscharnier), de Sfinx (10.000–20.000 t,
 - Bij de **bestelbus** ontbreekt nog een URL voor de rijbewijs-B-grens.
 - Beslissen: 737 schrappen (drie vliegtuigen)? Eén brug minder bovenin (dan is een ander object rond 5–7 kt
   nodig)?
+
+## Controle voor 1.1.0 (16 december 2026)
+
+De klassengrenzen zijn vaste spelwaarden in kg. Objecten zijn vergelijkingen bij benadering.
+Deze toelichting gaat voor op de voorlopige schattingen in de tabel.
+
+- Dolfijn, 300 kg. [NOAA](https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin)
+  geeft 300–1.400 lb (136–635 kg). 300 kg ligt binnen dat bereik.
+- Fries paard, 590 kg. [PetMD](https://www.petmd.com/horse/breeds/friesian) geeft 1.300+ lb
+  (circa 590 kg). Daarom is de drempel van 560 naar 590 kg aangepast.
+- Moai, 12,5 t. Dit is een voorbeeld van een groter beeld. Het
+  [Easter Island Statue Project](https://www.eisp.org/544/) corrigeerde zijn oude gemiddelde
+  van 12,5 naar 9,86 t. De beelden [verschillen sterk in gewicht](https://en.wikipedia.org/wiki/Moai).
+- Zeppelin, 130 t. Voorbeeld met gedeeltelijke belading. De
+  [LZ 129](https://de.wikipedia.org/wiki/LZ_129) woog leeg 118 t en in dienst rond 220 t.
+  De eerdere berekening op basis van brandstof vervalt.
+- Koepel van het Pantheon, 4.500 t. Afgerond vanaf 4.535 t volgens het
+  [Monolithic Dome Institute](https://monolithicdome.com/pantheon-a-temple-to-all-gods).
+  [Archeoroma](https://www.archeoroma.org/?p=148) schat het gewicht hoger, rond 5.000 t.

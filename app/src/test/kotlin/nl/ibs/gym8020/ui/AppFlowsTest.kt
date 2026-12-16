@@ -274,6 +274,11 @@ class AppFlowsTest {
             assertTrue("heading shows the date", rule.has(older.format(DateTimeFormatter.ofLocalizedDate(FormatStyle.LONG))))
             assertTrue("not the heading of a training just finished", !rule.has("Done for today"))
             assertTrue("the record of then still counts", rule.has("New record"))
+            // 100 kg × 4 reaches the polar bear exactly in both series. The preceding
+            // week already reached 540 kg, so neither series has a new class.
+            assertTrue("session and week badges", rule.onAllNodesWithContentDescription("Polar bear")
+                .fetchSemanticsNodes().size == 2)
+            assertTrue("no new class below a previous best", !rule.has("New class"))
             rule.shot("en_16_older_summary")
 
             // Edit: the correction screen of that training, and back to its summary.

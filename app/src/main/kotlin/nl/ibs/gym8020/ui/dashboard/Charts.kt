@@ -84,6 +84,7 @@ fun LineChart(
     ranges: List<DayRange> = emptyList(),
     /** Radius of the dot on each point. */
     dotRadius: Dp = 2.dp,
+    connect: Boolean = true,
 ) {
     if (points.isEmpty()) return
     val measurer = rememberTextMeasurer()
@@ -153,7 +154,7 @@ fun LineChart(
             drawLine(Gym.Yellow.copy(alpha = .4f), Offset(xx, y(r.high)), Offset(xx, y(r.low)), 2.dp.toPx(), cap = StrokeCap.Round)
         }
         extraDots.forEach { drawCircle(Gym.Yellow.copy(alpha = .45f), 2.dp.toPx(), Offset(x(it), y(it.value))) }
-        if (points.size > 1) {
+        if (connect && points.size > 1) {
             val p = Path()
             points.forEachIndexed { i, pt -> if (i == 0) p.moveTo(x(pt), y(pt.value)) else p.lineTo(x(pt), y(pt.value)) }
             drawPath(p, Gym.Yellow, style = Stroke(2.dp.toPx(), cap = StrokeCap.Round))

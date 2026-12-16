@@ -1,0 +1,74 @@
+<resources>
+    <string-array name="volume_names">
+        <item>Giant panda</item>
+        <item>Ostrich</item>
+        <item>Sumo wrestler</item>
+        <item>Shetland pony</item>
+        <item>Lion</item>
+        <item>Upright piano</item>
+        <item>Zebra</item>
+        <item>Dolphin</item>
+        <item>Polar bear</item>
+        <item>Grand piano</item>
+        <item>Friesian horse</item>
+        <item>Cow</item>
+        <item>Bison</item>
+        <item>Cubic metre of water</item>
+        <item>Giraffe</item>
+        <item>Hippo</item>
+        <item>Elephant seal</item>
+        <item>Rhinoceros</item>
+        <item>Air ambulance</item>
+        <item>Delivery van</item>
+        <item>Orca</item>
+        <item>Monster truck</item>
+        <item>Elephant</item>
+        <item>Dom tower bell</item>
+        <item>T rex</item>
+        <item>Hubble</item>
+        <item>Moai</item>
+        <item>Lunar lander</item>
+        <item>Whale shark</item>
+        <item>Stonehenge</item>
+        <item>Humpback whale</item>
+        <item>Passenger jet</item>
+        <item>Truck</item>
+        <item>Argentinosaurus</item>
+        <item>Space shuttle</item>
+        <item>Locomotive</item>
+        <item>Blue whale</item>
+        <item>Airship</item>
+        <item>Jumbo jet</item>
+        <item>Statue of liberty</item>
+        <item>Double deck jet</item>
+        <item>High speed train</item>
+        <item>ISS</item>
+        <item>Cumulus cloud</item>
+        <item>Gold reserves</item>
+        <item>Wind turbine</item>
+        <item>Launch vehicle</item>
+        <item>Tower bridge</item>
+        <item>Giant sequoia</item>
+        <item>Container crane</item>
+        <item>London eye</item>
+        <item>Olympic pool</item>
+        <item>Moon rocket</item>
+        <item>Tunnel borer</item>
+        <item>Pantheon</item>
+        <item>Botlek bridge</item>
+        <item>Erasmus bridge</item>
+        <item>Van brienenoord bridge</item>
+        <item>Eiffel tower</item>
+    </string-array>
+    <string name="vol_new">New class</string>
+    <string name="vol_next">%1$s to %2$s</string>
+    <string name="vol_best">Best session</string>
+    <string name="vol_session">Session</string>
+    <string name="vol_best_week">Best week</string>
+    <string name="vol_week">Week so far</string>
+    <string name="vol_total">Lifetime volume</string>
+    <string name="vol_all">All workouts</string>
+    <string name="vol_by_session">By session</string>
+    <string name="vol_by_week">By week</string>
+    <string name="vol_avg">Dashed line · 4-week average</string>
+</resources>

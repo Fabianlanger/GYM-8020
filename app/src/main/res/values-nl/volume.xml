@@ -1,0 +1,74 @@
+<resources>
+    <string-array name="volume_names">
+        <item>Reuzenpanda</item>
+        <item>Struisvogel</item>
+        <item>Sumoworstelaar</item>
+        <item>Shetlandpony</item>
+        <item>Leeuw</item>
+        <item>Piano</item>
+        <item>Zebra</item>
+        <item>Dolfijn</item>
+        <item>IJsbeer</item>
+        <item>Concertvleugel</item>
+        <item>Fries paard</item>
+        <item>Koe</item>
+        <item>Bizon</item>
+        <item>Kuub water</item>
+        <item>Giraf</item>
+        <item>Nijlpaard</item>
+        <item>Zeeolifant</item>
+        <item>Neushoorn</item>
+        <item>Traumahelikopter</item>
+        <item>Bestelbus</item>
+        <item>Orka</item>
+        <item>Monstertruck</item>
+        <item>Olifant</item>
+        <item>Domklok</item>
+        <item>T. rex</item>
+        <item>Hubble</item>
+        <item>Moai</item>
+        <item>Maanlander</item>
+        <item>Walvishaai</item>
+        <item>Stonehenge</item>
+        <item>Bultrug</item>
+        <item>Passagiersvliegtuig</item>
+        <item>Vrachtwagen</item>
+        <item>Argentinosaurus</item>
+        <item>Spaceshuttle</item>
+        <item>Locomotief</item>
+        <item>Blauwe vinvis</item>
+        <item>Zeppelin</item>
+        <item>Jumbojet</item>
+        <item>Vrijheidsbeeld</item>
+        <item>Dubbeldeksjet</item>
+        <item>Hogesnelheidstrein</item>
+        <item>ISS</item>
+        <item>Stapelwolk</item>
+        <item>Goudvoorraad</item>
+        <item>Windturbine</item>
+        <item>Draagraket</item>
+        <item>Tower Bridge</item>
+        <item>Reuzensequoia</item>
+        <item>Containerkraan</item>
+        <item>London Eye</item>
+        <item>Olympisch bad</item>
+        <item>Maanraket</item>
+        <item>Tunnelboor</item>
+        <item>Pantheonkoepel</item>
+        <item>Botlekbrug</item>
+        <item>Erasmusbrug</item>
+        <item>Van Brienenoordbrug</item>
+        <item>Eiffeltoren</item>
+    </string-array>
+    <string name="vol_new">Nieuwe klasse</string>
+    <string name="vol_next">Nog %1$s tot %2$s</string>
+    <string name="vol_best">Beste training</string>
+    <string name="vol_session">Training</string>
+    <string name="vol_best_week">Beste week</string>
+    <string name="vol_week">Week tot nu toe</string>
+    <string name="vol_total">Volume sinds je begon</string>
+    <string name="vol_all">Alle workouts</string>
+    <string name="vol_by_session">Per training</string>
+    <string name="vol_by_week">Per week</string>
+    <string name="vol_avg">Stippellijn · gemiddelde van 4 weken</string>
+</resources>
