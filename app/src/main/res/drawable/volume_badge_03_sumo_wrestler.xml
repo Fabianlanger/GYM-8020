@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="130dp" android:height="123dp"
+    android:viewportWidth="260" android:viewportHeight="246">
+    <path android:pathData="M125 127Q89 119 62 137 51 148 79 169L65 178H101L92 152 130 164Z" android:fillColor="#F9C852" android:strokeColor="#171717" android:strokeWidth="3" />
+    <path android:pathData="M135 127Q171 119 198 137 209 148 181 169L195 178H159L168 152 130 164Z" android:fillColor="#F9C852" android:strokeColor="#171717" android:strokeWidth="3" />
+    <path android:pathData="M125 80Q97 76 82 91L55 110Q48 123 62 127L86 120Q87 141 130 146 173 141 174 120L198 127Q212 123 205 110L178 91Q163 76 135 80Z" android:fillColor="#F9C852" android:strokeColor="#171717" android:strokeWidth="3" />
+    <path android:pathData="M82 99Q76 111 86 122M58 112L70 119M61 107L75 115M95 109Q111 118 124 111" android:strokeColor="#171717" android:strokeWidth="3" />
+    <path android:pathData="M178 99Q184 111 174 122M202 112L190 119M199 107L185 115M165 109Q149 118 136 111" android:strokeColor="#171717" android:strokeWidth="3" />
+    <path android:pathData="M91 130Q130 145 169 130L167 145 144 152 139 166H121L116 152 93 145Z" android:fillColor="#171717" android:strokeColor="#F9C852" android:strokeWidth="3" />
+    <path android:pathData="M96 139Q130 152 164 139M130 147V161" android:strokeColor="#F9C852" android:strokeWidth="3" />
+    <path android:pathData="M107 71Q105 51 130 54 155 51 153 71L148 89Q130 105 112 89Z" android:fillColor="#F9C852" android:strokeColor="#171717" android:strokeWidth="3" />
+    <path android:pathData="M107 77L102 62Q110 50 124 54L118 43H142L136 54Q150 50 158 62L153 77 145 63Q130 68 115 63Z" android:fillColor="#171717" android:strokeColor="#F9C852" android:strokeWidth="2" />
+    <path android:pathData="M115 72L124 75M145 72L136 75M123 86H137" android:strokeColor="#171717" android:strokeWidth="3" />
+    <path android:pathData="M128 126C128 124.895 128.895 124 130 124 131.105 124 132 124.895 132 126 132 127.105 131.105 128 130 128 128.895 128 128 127.105 128 126Z" android:fillColor="#171717" />
+</vector>
